@@ -1,5 +1,5 @@
 Add-Type -AssemblyName System.Speech
-$dir = "C:\Workspace\openjiuwenothers\factory\video_audio"
+$dir = "C:\Workspace\openjiuwentrc\factory\video_audio"
 New-Item -ItemType Directory -Force -Path $dir | Out-Null
 
 $lines = @(
