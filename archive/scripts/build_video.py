@@ -1,6 +1,6 @@
 import os, subprocess
 
-OUT = r"C:\Workspace\openjiuwentrc\factory"
+OUT = r"C:\Workspace\openjiuwen-trc\factory"
 SC = os.path.join(OUT, "video_scenes")
 AU = os.path.join(OUT, "video_audio")
 FF = r"C:\Users\m00645993\AppData\Local\Temp\opencode\vidvenv\Lib\site-packages\imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe"
